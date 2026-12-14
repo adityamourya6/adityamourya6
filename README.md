@@ -12,8 +12,6 @@ I used four ArUco markers to map overhead camera pixels to floor coordinates. Th
 
 ## Perception and control
 
-[![CARLA lane detection coverage across 12 runs. Nine runs yielded detections and three had none.](lane-coverage.svg)](https://github.com/adityamourya6/carla-lane-assist/blob/main/RESULTS.md)
-
 **[Lane perception](https://github.com/adityamourya6/carla-lane-assist/blob/main/RESULTS.md)** · I kept all 12 runs in the coverage calculation, including three with no detections. Where both a lane estimate and a reference were available, the mean absolute cross-track discrepancy was **0.219 m**.
 
 **[Lane keeping](https://github.com/adityamourya6/carla-lkas/blob/main/RESULTS.md)** · Lane pairs passed geometry checks in 208 of 251 replay frames. I checked steering magnitude and rate limits over 2,880 PID updates.
