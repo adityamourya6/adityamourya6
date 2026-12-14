@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 202" width="880" height="202" role="img" aria-label="CARLA lane detection coverage by run">
+<title>Paired detections by run in CARLA</title>
+<rect width="880" height="202" rx="14" fill="#092923"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="28" y="36" fill="#8ce7b6" font-size="15" font-weight="bold">CARLA   /   LANE DETECTION</text>
+<text x="26" y="101" font-weight="bold" fill="#f0fff9" font-size="54">86.05%</text>
+<text x="28" y="135" font-size="18" fill="#e2f6ed">Detection coverage</text>
+<text x="28" y="165" font-size="16" fill="#acd4c5">8,407 of 9,770 observations</text>
+<text x="312" y="36" font-size="16" fill="#def9ed">Coverage by run</text>
+<text x="851" y="36" font-size="14" text-anchor="end" fill="#acd4c5">22 APR 2026</text>
+<rect x="313.0" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="313.0" y="68.0" width="34" height="82.0" rx="3" fill="#57d99a"/>
+<text x="330.0" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">100%</text>
+<text x="330.0" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">01</text>
+<rect x="358.4" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="358.4" y="68.0" width="34" height="82.0" rx="3" fill="#57d99a"/>
+<text x="375.4" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">100%</text>
+<text x="375.4" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">02</text>
+<rect x="403.8" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="403.8" y="68.0" width="34" height="82.0" rx="3" fill="#57d99a"/>
+<text x="420.8" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">100%</text>
+<text x="420.8" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">03</text>
+<rect x="449.2" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="449.2" y="68.0" width="34" height="82.0" rx="3" fill="#57d99a"/>
+<text x="466.2" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">100%</text>
+<text x="466.2" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">04</text>
+<rect x="494.6" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="494.6" y="68.0" width="34" height="82.0" rx="3" fill="#57d99a"/>
+<text x="511.6" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">100%</text>
+<text x="511.6" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">05</text>
+<rect x="540.0" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="540.0" y="71.03764847996779" width="34" height="78.96235152003221" rx="3" fill="#57d99a"/>
+<text x="557.0" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">96%</text>
+<text x="557.0" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">06</text>
+<rect x="585.4" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<text x="602.4" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">0%</text>
+<text x="602.4" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">07</text>
+<rect x="630.8" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="630.8" y="68.0" width="34" height="82.0" rx="3" fill="#57d99a"/>
+<text x="647.8" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">100%</text>
+<text x="647.8" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">08</text>
+<rect x="676.2" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="676.2" y="70.40927835051546" width="34" height="79.59072164948454" rx="3" fill="#57d99a"/>
+<text x="693.2" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">97%</text>
+<text x="693.2" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">09</text>
+<rect x="721.5999999999999" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<text x="738.5999999999999" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">0%</text>
+<text x="738.5999999999999" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">10</text>
+<rect x="767.0" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<text x="784.0" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">0%</text>
+<text x="784.0" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">11</text>
+<rect x="812.4" y="68" width="34" height="82" rx="3" fill="#20483f"/>
+<rect x="812.4" y="68.0" width="34" height="82.0" rx="3" fill="#57d99a"/>
+<text x="829.4" y="61" fill="#c8f6e4" font-size="13" text-anchor="middle">100%</text>
+<text x="829.4" y="176" fill="#9bc5b9" font-size="13" text-anchor="middle">12</text>
+</g></svg>

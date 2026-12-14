@@ -1,14 +1,24 @@
 # Aditya Mourya Tatineni
 
-I’m an M.S. student in Mechatronics and Robotics at **NYU Tandon**. I build sensor rigs and write controllers. My current research interest is how a flexible robot can estimate its own shape and use that information when it makes contact.
+I study **Mechatronics and Robotics at NYU Tandon**. I build sensing rigs, write motion controllers and test how robots move through clutter. My research interest is how flexible robots can sense their own shape during contact.
+
+## [RoomRunner](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/main/roomrunner) · NYU robotics team project
+
+Our three-person team built a mobile manipulator that takes a request such as “bring the red block to the tray.” I worked across the system, from translating a request into a task and planning an A* route to controlling the LeKiwi base and the SO-101 arm for pickup and delivery.
+
+I used four ArUco markers to map overhead camera pixels to floor coordinates. That gave the robot a common frame for locating objects, mapping obstacles and following waypoints. I also worked on localization and the MuJoCo room simulation.
+
+[Perception](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/main/roomrunner/roomrunner_perception) · [Localization](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/main/roomrunner/roomrunner_localization) · [Planning](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/main/roomrunner/roomrunner_planning) · [Control](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/main/roomrunner/roomrunner_control) · [Manipulation](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/main/roomrunner/roomrunner_manipulation) · [Simulation](https://github.com/ahmadssadiq/ROB-6003-Team1/tree/main/roomrunner/roomrunner_sim)
 
 ## Perception and control
 
-| Project | What I measured |
-|---|---|
-| [Lane perception in CARLA](https://github.com/adityamourya6/carla-lane-assist/blob/main/RESULTS.md) | 8,407 paired detections in 9,770 logged observations. Mean absolute cross-track discrepancy was 0.219 m on paired rows. |
-| [Lane keeping and PID](https://github.com/adityamourya6/carla-lkas/blob/main/RESULTS.md) | 208 of 251 replay frames passed the lane geometry checks. I also tested steering bounds over 2,880 updates. |
-| [Predictive vehicle control](https://github.com/adityamourya6/Model-Predictive-Control-Systems-Linear-Parameter-Variance-) | 1.010 m position RMSE across 154 seconds of simulated driving. |
+[![CARLA lane detection coverage across 12 runs. Nine runs yielded detections and three had none.](lane-coverage.svg)](https://github.com/adityamourya6/carla-lane-assist/blob/main/RESULTS.md)
+
+**[Lane perception](https://github.com/adityamourya6/carla-lane-assist/blob/main/RESULTS.md)** · I kept all 12 runs in the coverage calculation, including three with no detections. Where both a lane estimate and a reference were available, the mean absolute cross-track discrepancy was **0.219 m**.
+
+**[Lane keeping](https://github.com/adityamourya6/carla-lkas/blob/main/RESULTS.md)** · Lane pairs passed geometry checks in 208 of 251 replay frames. I checked steering magnitude and rate limits over 2,880 PID updates.
+
+**[Predictive control](https://github.com/adityamourya6/Model-Predictive-Control-Systems-Linear-Parameter-Variance-)** · A six-state controller tracked a simulated trajectory for 154 seconds with a position RMSE of 1.01 m.
 
 ## Manipulation and mechanical design
 
