@@ -24,6 +24,6 @@ The Python controller updates every 20 ms. It predicts ten steps ahead using a s
 
 ## Hardware and experiments
 
-At the Automotive Research Association of India, I built two rigs to measure how fog affects distance sensing. I also trained a parking policy in Unity and deployed it on a 1:5 scale car. At Sandvik, I programmed KUKA and ABB arms on a production line.
+At the Automotive Research Association of India, I co-developed hands-on training kits for the ADAS lab in Chakan and used 3D printing to make components for them. I built two test rigs to measure how fog affects distance sensing. I also trained a parking policy in Unity and deployed it on a 1:5 scale car. At Sandvik, I programmed KUKA and ABB arms on a production line.
 
 [Find me on LinkedIn](https://www.linkedin.com/in/adityamouryatatineni/)
